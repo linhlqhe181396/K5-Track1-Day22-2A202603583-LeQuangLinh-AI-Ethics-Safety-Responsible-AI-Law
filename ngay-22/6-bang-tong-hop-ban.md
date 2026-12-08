@@ -2,8 +2,8 @@
 
 > Điền theo [Bài tập 2](../docs/06-table-pattern.md). Cả bàn chốt chung hai phần: **A** tổng hợp theo ngành, **B** kết luận bốn câu hỏi rút ra từ phần A. **Mỗi người** chép cả hai phần vào file này trong repo của mình.
 
-- Bàn số: <!-- Điền -->
-- Thành viên và ngành: <!-- Điền: Họ tên — ngành; Họ tên — ngành; … -->
+- Bàn số: 3
+- Thành viên và ngành: Lê Quang Linh — Mobility / autonomous driving
 
 ## A · Tổng hợp theo ngành
 
@@ -11,7 +11,7 @@ Mỗi ngành trong bàn một dòng; hai người cùng ngành thì gộp chung 
 
 | Ngành | Mức độ high stakes | Harm hay lặp lại | Layer hay bắt đầu lỗi | Human in the loop hoặc guardrail |
 |---|---|---|---|---|
-| <!-- Điền: ngành (người mang) --> | <!-- Điền: Snapshot dòng 2 --> | <!-- Điền: harm lens trong case đã làm --> | <!-- Điền: Harm Map trường 4, ghi rõ nếu là giả thuyết --> | <!-- Điền: Snapshot dòng 4 --> |
+| Mobility / autonomous driving (Lê Quang Linh) | Cao — hệ thống có thể điều khiển xe ở tốc độ cao và sai một lần có thể gây tử vong hoặc thương tích [Uber Tempe; Tesla Delray Beach] | Injury và loss of life lặp lại ở cả hai case; còn có nguy cơ psychological và financial harm | Safety system và cơ chế giám sát người lái; khả năng model nhận dạng sai chỉ là giả thuyết ở case Uber vì nguồn không công bố kiến trúc | Rất cao — đội an toàn độc lập review trước thử nghiệm công khai và sau sự cố; người lái phải giám sát liên tục và can thiệp trước va chạm |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
 
